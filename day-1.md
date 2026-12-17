@@ -1,6 +1,8 @@
 # Daily Learning
 
 ## Morning Planning
+<img alt="cloudy morning"src="https://octodex.github. com/ images/cloud. jpg"width="1ee"align="right">
+
 - [ ] Check out the [GitHub blog](https://github.blog/) for topic ideas.
 - [ ] Learn about [GitHub Pages](https://pages.github.com/).
 - [ ] Convert my first blog post into an actual webpage.
